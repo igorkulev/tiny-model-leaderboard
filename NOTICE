@@ -1,0 +1,26 @@
+Tiny Model Leaderboard
+======================
+
+The code in this repository is licensed under the MIT License (see LICENSE).
+
+Benchmark data
+--------------
+
+Benchmark data is fetched at build time from Tiny League
+(https://tinyleague.org, https://github.com/nunodonato/tinyleague) and is
+licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
+
+    Benchmark data from Tiny League (https://tinyleague.org), CC BY 4.0.
+
+Changes made here: the upstream per-model JSON scores are flattened into one
+row per model/benchmark pair (keeping the highest reported score per pair and
+benchmarks reported by at least two models) and re-analysed into pairwise
+Bradley–Terry ratings. No upstream data files are committed to this repository.
+
+Trademark
+---------
+
+This is an independent project and is not affiliated with, endorsed by, or
+sponsored by Tiny League. The Tiny League name and marks belong to their
+respective owner and are not covered by the data license above.
